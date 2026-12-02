@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - master
+      - wildblue-patch-1
     tags:
       - '*'
   pull_request:
