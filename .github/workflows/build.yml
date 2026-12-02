@@ -9,6 +9,7 @@ on:
   pull_request:
     branches:
       - master
+      - wildblue-patch-1
   workflow_dispatch:
 
 jobs:
